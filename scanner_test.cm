@@ -1,0 +1,26 @@
+/* Comment Test */
+
+int abc123;
+int x1;
+
+void main(void)
+{
+    x1 = 10;
+    abc123 = 20;
+
+    if (x1 <= abc123)
+        x1 = x1 + 1;
+
+    if (x1 != abc123)
+        x1 = x1 - 1;
+
+    while (x1 >= 0)
+        x1 = x1 / 2;
+
+    /* comment */
+    /**/
+    /***/
+    /* nested /* test */
+
+    output(x1);
+}
