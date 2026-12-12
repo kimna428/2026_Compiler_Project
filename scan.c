@@ -191,7 +191,7 @@ TokenType getToken(void)
          }
          break;
        case INID:
-         if (!isalnum(c))
+         if (!isalnum(c)) // ID = letter(letter|digit)*
          { /* backup in the input */
            ungetNextChar();
            save = FALSE;
